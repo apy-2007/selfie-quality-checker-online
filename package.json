@@ -1,0 +1,12 @@
+{
+  "name": "selfie-quality-checker-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check a selfie for blur, brightness, contrast and exposure before it goes to face recognition or a liveness check.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
